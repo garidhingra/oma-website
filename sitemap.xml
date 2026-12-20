@@ -1,12 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://onemealapart.com/</loc>
+    <loc>https://www.onemealapart.com/</loc>
+    <lastmod>2026-07-22</lastmod>
   </url>
   <url>
-    <loc>https://onemealapart.com/about.html</loc>
+    <loc>https://www.onemealapart.com/about.html</loc>
+    <lastmod>2026-06-29</lastmod>
   </url>
   <url>
-    <loc>https://onemealapart.com/programs.html</loc>
+    <loc>https://www.onemealapart.com/programs.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/assessments.html</loc>
+    <lastmod>2026-06-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/bloating-decoder.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/hormone-reset-readiness.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/metabolic-clarity-score.html</loc>
+    <lastmod>2026-06-29</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/weight-loss-audit.html</loc>
+    <lastmod>2026-06-30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/privacy.html</loc>
+    <lastmod>2026-03-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/terms.html</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://www.onemealapart.com/disclaimer.html</loc>
+    <lastmod>2026-02-21</lastmod>
   </url>
 </urlset>
