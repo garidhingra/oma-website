@@ -249,6 +249,107 @@ height:28px;
 transform:scale(1.08);
 }
 
+/* What clients say */
+section.clients-say{
+max-width:none;
+background:#FEF8F5;
+padding:80px 20px;
+}
+
+.clients-say .cs-wrap{
+max-width:1000px;
+margin:auto;
+}
+
+.clients-say h2{
+color:#2D4A3E;
+margin-bottom:44px;
+}
+
+.cs-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:28px;
+align-items:stretch;
+}
+
+.cs-card{
+margin:0;
+padding:40px 36px 32px;
+border-radius:14px;
+display:flex;
+flex-direction:column;
+}
+
+.cs-card--dark{
+background:#2D4A3E;
+color:#F9F8F3;
+}
+
+.cs-card--light{
+background:#F9F8F3;
+color:#2D4A3E;
+border:1px solid #E4E8E2;
+}
+
+.cs-rule{
+width:44px;
+height:3px;
+border-radius:2px;
+margin-bottom:22px;
+}
+
+.cs-card--dark .cs-rule{background:#C4704A;}
+.cs-card--light .cs-rule{background:#6B8E7D;}
+
+.cs-highlight{
+font-style:italic;
+font-size:1.55rem;
+line-height:1.35;
+margin:0 0 20px;
+color:inherit;
+}
+
+.cs-full{
+font-size:0.98rem;
+line-height:1.75;
+margin:0 0 28px;
+color:inherit;
+opacity:0.88;
+}
+
+.cs-attr{
+margin-top:auto;
+font-size:0.82rem;
+letter-spacing:0.08em;
+text-transform:uppercase;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+.cs-card--dark .cs-attr{color:#F9F8F3;opacity:0.8;}
+.cs-card--light .cs-attr{color:#6B8E7D;}
+
+.cs-note{
+text-align:center;
+font-size:0.88rem;
+color:#4B5563;
+margin:28px 0 0;
+}
+
+.cs-note a{
+color:#2D4A3E;
+text-decoration:underline;
+text-decoration-color:#C4704A;
+text-underline-offset:3px;
+}
+
+@media(max-width:768px){
+section.clients-say{padding:56px 18px;}
+.cs-grid{grid-template-columns:1fr;gap:20px;}
+.cs-card{padding:30px 24px 26px;}
+.cs-highlight{font-size:1.3rem;}
+}
+
 
 </style>
 
@@ -428,6 +529,36 @@ Care remains individualized while grounded in physiology and accountability.
       </a>
 
     </div>
+  </div>
+</section>
+
+<!-- WHAT CLIENTS SAY -->
+
+<section class="clients-say" aria-labelledby="clients-say-heading">
+  <div class="cs-wrap">
+    <h2 id="clients-say-heading">What clients say</h2>
+
+    <div class="cs-grid">
+      <figure class="cs-card cs-card--dark">
+        <div class="cs-rule" aria-hidden="true"></div>
+        <blockquote style="margin:0;">
+          <p class="cs-highlight">&ldquo;It feels sustainable in the long run.&rdquo;</p>
+          <p class="cs-full">There were no extreme restrictions, just balanced, practical guidance. Regular follow-ups helped me stay consistent. Most suggestions are around normal everyday food. It feels sustainable in the long run.</p>
+        </blockquote>
+        <figcaption class="cs-attr">D. &middot; Weight Management</figcaption>
+      </figure>
+
+      <figure class="cs-card cs-card--light">
+        <div class="cs-rule" aria-hidden="true"></div>
+        <blockquote style="margin:0;">
+          <p class="cs-highlight">&ldquo;I feel more confident and I have more energy.&rdquo;</p>
+          <p class="cs-full">My health is really improving: bloating, weight loss, everything. I feel more confident and I have more energy. Thank you for the healthier lifestyle you&rsquo;ve given me to follow.</p>
+        </blockquote>
+        <figcaption class="cs-attr">N. &middot; 2 years with OMA</figcaption>
+      </figure>
+    </div>
+
+    <p class="cs-note">Individual results vary. <a href="https://instagram.com/onemealapart" target="_blank" rel="noopener">More client stories on Instagram</a></p>
   </div>
 </section>
 
